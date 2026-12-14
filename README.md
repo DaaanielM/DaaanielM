@@ -48,12 +48,6 @@ Tengo conocimiento en inteligencia artificial y agentes de software aplicados al
   </tr>
 </table>
 
-También hay proyectos públicos con Vue, PHP, Laravel, Ionic y React Native.
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,php,laravel&theme=dark" alt="Vue, PHP y Laravel" />
-</p>
-
 ## Actividad
 
 Estas cifras salen de la actividad pública y se actualizan solas.
@@ -61,14 +55,6 @@ Estas cifras salen de la actividad pública y se actualizan solas.
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=DaaanielM&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=7dd3fc&icon_color=a78bfa&text_color=c9d1d9&ring_color=7dd3fc&custom_title=Actividad%20p%C3%BAblica" alt="Estadísticas públicas de GitHub: estrellas y commits" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaaanielM&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=7dd3fc&text_color=c9d1d9&custom_title=Lenguajes%20p%C3%BAblicos" alt="Lenguajes más usados en los repositorios públicos" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DaaanielM&bg_color=0d1117&color=c9d1d9&line=7dd3fc&point=a78bfa&hide_border=true&area=true" alt="Gráfico de actividad del último mes" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/7dd3fc/DaaanielM" alt="Calendario de contribuciones públicas" width="100%" />
 </p>
 
 ## Proyectos destacados
