@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Daniel M — Full Stack Developer</title>
+  <desc id="desc">Ingeniero de software. Full Stack Developer con .NET, C#, Node.js, Angular, React y SQL Server.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="48%" stop-color="#0c1424"/>
+      <stop offset="100%" stop-color="#140c1e"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0" cy="0.55" r="0.55">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="1" cy="0" r="0.55">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.38"/>
+      <stop offset="68%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#grid)"/>
+  <rect width="1280" height="420" fill="url(#glowL)"/>
+  <rect width="1280" height="420" fill="url(#glowR)"/>
+  <rect x="0" y="0" width="1280" height="3" fill="url(#accent)"/>
+
+  <g fill="none" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="1.2">
+    <path d="M980 78 L1064 132 L1168 96 L1210 168"/>
+    <path d="M1064 132 L1112 214 L1024 248 L960 196 Z"/>
+    <path d="M1168 96 L1224 210"/>
+    <path d="M1112 214 L1204 286 L1128 332"/>
+    <path d="M1024 248 L1088 318"/>
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="980" cy="78" r="4"/>
+    <circle cx="1064" cy="132" r="5"/>
+    <circle cx="1168" cy="96" r="3.5"/>
+    <circle cx="1210" cy="168" r="3"/>
+    <circle cx="1224" cy="210" r="2.5"/>
+  </g>
+  <g fill="#c4b5fd">
+    <circle cx="1112" cy="214" r="5"/>
+    <circle cx="1024" cy="248" r="3.5"/>
+    <circle cx="960" cy="196" r="3"/>
+    <circle cx="1204" cy="286" r="4"/>
+    <circle cx="1128" cy="332" r="3"/>
+    <circle cx="1088" cy="318" r="2.5"/>
+  </g>
+  <circle cx="1148" cy="64" r="46" fill="none" stroke="#a78bfa" stroke-opacity="0.35"/>
+  <circle cx="1148" cy="64" r="7" fill="#a78bfa" fill-opacity="0.85"/>
+
+  <text x="72" y="128" fill="#7dd3fc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3.5">INGENIERO DE SOFTWARE</text>
+  <text x="72" y="204" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="700">Daniel M</text>
+  <rect x="74" y="226" width="148" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="72" y="276" fill="#7dd3fc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="600">Full Stack Developer</text>
+  <text x="72" y="322" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18">.NET   ·   C#   ·   Node.js   ·   Angular   ·   React   ·   SQL Server</text>
+  <text x="72" y="368" fill="#64748b" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1.5">COLOMBIA</text>
+</svg>
